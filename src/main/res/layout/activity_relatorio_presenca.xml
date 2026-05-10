@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#050816">
+
+    <LinearLayout
+        android:id="@+id/containerRelatorio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageButton
+            android:id="@+id/btnVoltarRelatorio"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/ic_arrow_back"
+            android:tint="#FFFFFF"
+            android:background="@drawable/botao_voltar_bg"
+            android:padding="12dp"
+            android:contentDescription="Voltar" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Relatório de Presença"
+            android:textColor="#00E5FF"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:id="@+id/txtDataRelatorio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Data: hoje"
+            android:textColor="#B0BEC5"
+            android:textSize="16sp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnSelecionarData"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Selecionar data"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#050816"
+            android:backgroundTint="#00E5FF"
+            android:layout_marginBottom="30dp" />
+
+        <FrameLayout
+            android:layout_width="260dp"
+            android:layout_height="260dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="30dp">
+
+            <ProgressBar
+                android:id="@+id/progressPresenca"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="260dp"
+                android:layout_height="260dp"
+                android:max="100"
+                android:progress="0"
+                android:progressDrawable="@drawable/progresso_circular"
+                android:rotation="-90" />
+
+            <TextView
+                android:id="@+id/txtPorcentagemCentro"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="0%"
+                android:textColor="#00E5FF"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3"
+            android:layout_marginBottom="22dp">
+
+            <TextView
+                android:id="@+id/txtTotalAlunos"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="0\nAlunos"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:background="@drawable/card_relatorio_bg"
+                android:layout_marginEnd="6dp" />
+
+            <TextView
+                android:id="@+id/txtPresentes"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="0\nPresentes"
+                android:textColor="#00E676"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:background="@drawable/card_relatorio_bg"
+                android:layout_marginStart="6dp"
+                android:layout_marginEnd="6dp" />
+
+            <TextView
+                android:id="@+id/txtAusentes"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="0\nAusentes"
+                android:textColor="#FF5252"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:background="@drawable/card_relatorio_bg"
+                android:layout_marginStart="6dp" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnCompartilharRelatorio"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Compartilhar relatório"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1E88E5"
+            android:layout_marginBottom="30dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chamadas do dia"
+            android:textColor="#00E5FF"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="14dp" />
+
+        <LinearLayout
+            android:id="@+id/containerChamadasDoDia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="25dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Alunos presentes"
+            android:textColor="#00E676"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:id="@+id/containerPresentes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_relatorio_bg"
+            android:padding="18dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:id="@+id/txtListaPresentes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nenhum aluno presente."
+                android:textColor="#FFFFFF"
+                android:textSize="16sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Alunos ausentes"
+            android:textColor="#FF5252"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:id="@+id/containerAusentes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_relatorio_bg"
+            android:padding="18dp"
+            android:layout_marginBottom="25dp">
+
+            <TextView
+                android:id="@+id/txtListaAusentes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nenhum aluno ausente."
+                android:textColor="#FFFFFF"
+                android:textSize="16sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

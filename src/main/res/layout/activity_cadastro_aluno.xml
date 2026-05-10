@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#050816">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+        <ImageButton
+            android:id="@+id/btnVoltar"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/ic_arrow_back"
+            android:tint="#FFFFFF"
+            android:background="@drawable/botao_voltar_bg"
+            android:padding="12dp"
+            android:layout_gravity="start"
+            android:layout_marginBottom="30dp"
+            android:contentDescription="Voltar" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cadastro de Aluno"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#00E5FF"
+                android:layout_marginBottom="30dp"/>
+
+            <EditText
+                android:id="@+id/etNome"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Nome Completo"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#78909C"
+                android:background="#1F2937"
+                android:padding="14dp"/>
+
+            <EditText
+                android:id="@+id/etCurso"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Curso"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#78909C"
+                android:background="#1F2937"
+                android:padding="14dp"
+                android:layout_marginTop="14dp"/>
+
+            <EditText
+                android:id="@+id/etRgmCadastro"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="RGM"
+                android:inputType="number"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#78909C"
+                android:background="#1F2937"
+                android:padding="14dp"
+                android:layout_marginTop="14dp"/>
+
+            <Button
+                android:id="@+id/btnSalvarAluno"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="SALVAR CADASTRO"
+                android:textStyle="bold"
+                android:textColor="#050816"
+                android:backgroundTint="#00E5FF"
+                android:layout_marginTop="24dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
